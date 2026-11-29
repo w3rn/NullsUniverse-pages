@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru" data-color-mode="auto" data-light-theme="light" data-dark-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1f2328" />
+    <meta
+      name="description"
+      content="Null's Universe — офлайн-студия модов и скриптов для Null's Brawl: редактор content.json, рантайм скриптов, разбор ресурсов, база знаний."
+    />
+    <title>Null's Universe — студия модов и скриптов</title>
+    <script>
+      ;(function () {
+        try {
+          var stored = localStorage.getItem('nu:color-mode')
+          var mode = stored || 'auto'
+          document.documentElement.setAttribute('data-color-mode', mode)
+          if (mode === 'auto') {
+            var dark = window.matchMedia('(prefers-color-scheme: dark)').matches
+            document.documentElement.setAttribute('data-light-theme', dark ? 'dark' : 'light')
+            document.documentElement.setAttribute('data-dark-theme', 'dark')
+          }
+        } catch (error) {
+          void error
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/NullsUniverse-pages/assets/index-B6XezG0g.js"></script>
+    <link rel="modulepreload" crossorigin href="/NullsUniverse-pages/assets/rolldown-runtime-DoHqwKmD.js">
+    <link rel="modulepreload" crossorigin href="/NullsUniverse-pages/assets/react-Cs9P1MZ4.js">
+    <link rel="modulepreload" crossorigin href="/NullsUniverse-pages/assets/codemirror-B_O4CV2D.js">
+    <link rel="stylesheet" crossorigin href="/NullsUniverse-pages/assets/index-DiIaW_V5.css">
+  <link rel="manifest" href="/NullsUniverse-pages/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
